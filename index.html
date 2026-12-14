@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RJfashion | Luxury Store</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+RJ<span>fashion</span>
+</div>
+
+<div class="menu-icon" onclick="openMenu()">
+☰
+</div>
+ <nav id="menu">
+
+<a href="#home">Home</a>
+<a href="#producten">Producten</a>
+<a href="#reviews">Recensies</a>
+<a href="#verhaal">Ons Verhaal</a>
+<a href="#contact">Contact</a>
+
+</nav>
+<a href="#home">Home</a>
+<a href="#producten">Producten</a>
+<a href="#reviews">Recensies</a>
+<a href="#verhaal">Ons Verhaal</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="cart" onclick="openCart()">
+🛒 <span id="cart-count">0</span>
+</div>
+
+
+<div id="cart-box">
+
+<h2>Jouw winkelwagen</h2>
+
+<p id="cart-items">
+Je winkelwagen is leeg.
+</p>
+
+<h3>Totaal: €<span id="total">0</span></h3>
+
+<button onclick="closeCart()">
+Sluiten
+</button>
+
+</div>
+
+</header>
+
+<section class="hero" id="home"> <section class="luxury-banner">
+
+<h2>Nieuwe collectie 2026</h2>
+
+<p>
+Ontdek de nieuwste fashion, sneakers en lifestyle producten.
+</p>
+
+<button>
+Bekijk collectie
+</button>
+
+</section>
+  
+
+<div class="hero-text">
+
+<h1>RJfashion</h1>
+
+<h2>Luxury Fashion & Lifestyle</h2>
+
+<p>
+Premium kleding, sneakers, elektronica en accessoires.
+</p>
+
+<button>
+Shop collectie
+</button>
+
+</div>
+
+</section>
+
+
+
+<section id="kleding" class="section">
+
+<h2>Kleding</h2>
+
+<div class="products">
+
+
+<div class="product">
+
+<div class="label">
+🔥 Nieuw
+</div>
+
+<img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=600">
+
+<h3>Stone Island Hoodie</h3>
+
+<p>Premium streetwear</p>
+
+<span>€299</span>
+
+<button onclick="addFavorite()">♡ Favoriet</button>
+<button onclick="addCart(299)">
+🛒 Toevoegen
+</button>
+
+</div>
+<img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=600">
+<h3>Stone Island Hoodie</h3>
+<p>Premium streetwear</p>
+<span>€299</span>
+<button onclick="addCart()">Toevoegen</button>
+</div>
+
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600">
+<h3>Essentials Hoodie</h3>
+<p>Modern comfort</p>
+<span>€120</span>
+<button onclick="addCart()">Toevoegen</button>
+</div>
+
+
+<div class="label">
+🏷️ Sale
+</div>
+<img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=600">
+<h3>Acne Studios</h3>
+<p>Luxe fashion</p>
+<span>€350</span>
+<button onclick="addCart()">Toevoegen</button>
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+<section id="sneakers" class="section">
+
+<h2>Sneakers</h2>
+
+<div class="products">
+
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600">
+<h3>Dior B30</h3>
+<p>Luxury sneaker style</p>
+<span>€950</span>
+<button onclick="addCart()">Toevoegen</button>
+</div>
+
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=600">
+<h3>Travis Scott Jordan 1</h3>
+<p>Exclusive sneakers</p>
+<span>€1200</span>
+<button onclick="addCart()">Toevoegen</button>
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+
+<section id="elektronica" class="section">
+
+<h2>Elektronica</h2>
+
+<div class="products">
+
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=600">
+<h3>AirPods Max</h3>
+<p>Premium audio</p>
+<span>€579</span>
+<button onclick="addCart()">Toevoegen</button>
+</div>
+
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1599669454699-248893623440?w=600">
+<h3>Gaming Headset</h3>
+<p>High performance</p>
+<span>€199</span>
+<button onclick="addCart()">Toevoegen</button>
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+<section id="accessoires" class="section">
+
+<h2>Accessoires</h2>
+
+<div class="products">
+
+
+<div class="label">
+🏷️ Sale
+</div>
+<img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=600">
+<h3>Luxe Horloge</h3>
+<p>Premium uitstraling</p>
+<span>€500</span>
+<button onclick="addCart()">Toevoegen</button>
+</div>
+
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600">
+<h3>Luxe Tas</h3>
+<p>Stijlvolle accessoires</p>
+<span>€250</span>
+<button onclick="addCart()">Toevoegen</button>
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+<section class="about" id="verhaal">
+
+<h2>Over RJfashion</h2>
+
+<p>
+RJfashion combineert moderne fashion, luxe lifestyle
+en technologie in één exclusieve webshop.
+</p>
+
+</section>
+
+
+
+
+<section id="contact" class="contact">
+
+<h2>Contact</h2>
+
+<p>Email: info@rjfashion.nl</p>
+
+<p>Instagram: @rjfashion</p>
+
+</section>
+
+
+
+
+<footer>
+
+<p>
+© 2026 RJfashion
+</p>
+
+</footer>
+
+
+
+<script src="script.js"></script>
+<section class="section" id="producten">
+
+<h2>Onze Producten</h2>
+
+<div class="products">
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=600">
+<h3>Stone Island</h3>
+<p>Premium streetwear</p>
+<button>Bekijk collectie</button>
+</div>
+
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600">
+<h3>Dior B30</h3>
+<p>Luxe sneakers</p>
+<button>Bekijk collectie</button>
+</div>
+
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=600">
+<h3>AirPods Max</h3>
+<p>Premium geluid</p>
+<button onclick="addFavorite()">♡ Favoriet</button>
+<button onclick="addCart()">🛒 Toevoegen</button>
+</div>
+
+
+</div>
+
+</section>
+
+
+<section class="about">
+
+<h2>Ons Verhaal</h2>
+
+<p>
+RJfashion staat voor luxe, stijl en innovatie.
+Wij combineren fashion, sneakers, elektronica en accessoires
+voor mensen die houden van een premium uitstraling.
+</p>
+
+</section>
+
+
+<section class="contact" id="contact">
+
+<h2>Contact</h2>
+
+<p>Email: info@rjfashion.nl</p>
+
+<p>Instagram: @rjfashion</p>
+
+</section>
+  <section class="reviews" id="reviews">
+
+<h2>Wat klanten zeggen</h2>
+
+<div class="review-container">
+
+
+<div class="review">
+
+<h3>⭐⭐⭐⭐⭐</h3>
+
+<p>
+"Geweldige kwaliteit en snelle levering. 
+Mijn nieuwe favoriete webshop!"
+</p>
+
+<strong>- Sam</strong>
+
+</div>
+
+
+
+<div class="review">
+
+<h3>⭐⭐⭐⭐⭐</h3>
+
+<p>
+"De collectie ziet er luxe uit en de service is top."
+</p>
+
+<strong>- Yassin</strong>
+
+</div>
+
+
+
+<div class="review">
+
+<h3>⭐⭐⭐⭐⭐</h3>
+
+<p>
+"Mooie producten en een professionele uitstraling."
+</p>
+
+<strong>- Lisa</strong>
+
+</div>
+
+
+</div>
+
+</section>
+</body>
+</html>
